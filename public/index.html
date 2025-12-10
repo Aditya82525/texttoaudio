@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Groq Text to Speech</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="box">
+    <h2>Groq Text to Speech</h2>
+
+    <textarea id="textInput" placeholder="Type something..."></textarea>
+
+    <select id="voiceSelect">
+        <option value="Aaliyah-PlayAI">Aaliyah</option>
+        <option value="Adelaide-PlayAI">Adelaide</option>
+        <option value="Atlas-PlayAI">Atlas</option>
+        <option value="Basil-PlayAI">Basil</option>
+        <option value="Cillian-PlayAI">Cillian</option>
+        <option value="Ruby-PlayAI">Ruby</option>
+        <option value="Thunder-PlayAI">Thunder</option>
+    </select>
+
+    <button onclick="convert()">Convert to Audio</button>
+
+    <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
